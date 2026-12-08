@@ -1,4 +1,9 @@
-## Windows
+```console
+$ leechio install --help
+install, upgrade, remove, or run from source
+```
+
+## `01` install --windows
 
 1. Download `Leechio-Setup.exe` from the [latest release](https://github.com/tr33k/Leechio/releases/latest).
 2. Run it. Windows SmartScreen says "unknown publisher" because the installer isn't code-signed. Choose **More info**, then **Run anyway**.
@@ -13,17 +18,17 @@ Leechio runs in the background without a window. The Start menu has two entries:
 
 Next: [Setup](Setup).
 
-## Upgrade
+## `02` upgrade
 
 Download the newer `Leechio-Setup.exe` and run it over your current copy. It stops the running copy for you and keeps your settings. If Leechio isn't running afterwards, start it from the Start menu.
 
-## Uninstall
+## `03` uninstall
 
 Remove **Leechio** under Windows **Settings > Apps**. The uninstaller asks whether to delete your saved login and downloaded video too. Choose **No** to keep them for a later install.
 
 Before deleting downloads, check that you've [seeded them long enough](Seeding-and-ratio).
 
-## Run from source
+## `04` run --from-source
 
 You need Node.js 18 or newer and Python 3.10 to 3.13. Python 3.12 is the safe choice.
 

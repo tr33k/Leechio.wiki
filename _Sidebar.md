@@ -1,14 +1,14 @@
-**Leechio**
+### `leechio/`
 
-- [Home](Home)
-- [Installation](Installation)
-- [Setup](Setup)
-- [Settings](Settings)
-- [Seeding and ratio](Seeding-and-ratio)
-- [Troubleshooting](Troubleshooting)
+- 📁 [`home`](Home)
+- 📄 [`install`](Installation)
+- 📄 [`setup`](Setup)
+- 📄 [`config`](Settings)
+- 📄 [`seed`](Seeding-and-ratio)
+- 📄 [`doctor`](Troubleshooting)
 
-**Links**
+### `links/`
 
-- [Download](https://github.com/tr33k/Leechio/releases/latest)
-- [Discussions](https://github.com/tr33k/Leechio/discussions)
-- [Source code](https://github.com/tr33k/Leechio)
+- 📦 [`releases`](https://github.com/tr33k/Leechio/releases/latest)
+- 💬 [`discussions`](https://github.com/tr33k/Leechio/discussions)
+- 🛠 [`source`](https://github.com/tr33k/Leechio)
