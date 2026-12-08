@@ -34,6 +34,10 @@ Use the desktop app. Stremio's website can't add plain `http` addresses.
 
 That isn't supported. Only the PC running Leechio can use it.
 
+## `ERR_08` TorrentLeech shows "leeching", not "seeding"
+
+You don't have the whole torrent yet. That happens after watching part of a film, or one episode of a season pack, and some torrents hold extra files besides the video. Press **Download full copy** on the [downloads page](http://127.0.0.1:7000/status). See [Seeding and ratio](Seeding-and-ratio).
+
 ## `tail -f` See what is going wrong
 
 Run **Stop Leechio**, then start it in PowerShell so you can read its messages:

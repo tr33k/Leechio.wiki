@@ -49,11 +49,13 @@ Streams are sorted by seeders.
 
 ## `GET /status`
 
-`http://127.0.0.1:7000/status` shows what you've played since Leechio last started, with download and upload speed.
+`http://127.0.0.1:7000/status` lists every title you've played and not deleted, with download and upload speed, amount uploaded, ratio and seeding time. You can search by name, filter by state and sort the list. Each one has **Stop sharing**, **Resume sharing** and **Delete**, and partial ones have **Download full copy**. Seeding limits are on the settings page; see [Seeding and ratio](Seeding-and-ratio).
 
 | State | Meaning |
 |---|---|
-| Streaming | you're watching and data is arriving |
-| Waiting for data | you're watching and nothing is arriving right now |
-| Downloaded | the whole video file is on disk |
-| Paused | not downloading. It can still upload |
+| Watching | you're playing it now |
+| Checking files | Leechio is checking what's on disk |
+| Seeding | you have the whole torrent and are sharing it |
+| Sharing 40% | you're sharing the part you have |
+| Downloading | fetching the full copy you asked for |
+| Stopped | you stopped it, or it reached a limit |
