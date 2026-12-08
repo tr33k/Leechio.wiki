@@ -5,6 +5,10 @@
 3. For movies, check that the release's category is ticked ([Settings](Settings)).
 4. The title may simply not be on TorrentLeech.
 
+## No streams for anime
+
+You need version 0.1.4 or newer. If you upgraded and Stremio still shows nothing, remove Leechio under **Addons** and add it again. Your addon address is at the bottom of the settings page.
+
 ## Nothing happens after restarting the PC
 
 Leechio opens no window, and Windows can take a minute or two to start it. Wait, then open `http://127.0.0.1:7000/configure`. If it doesn't load, tick **Start with my computer** on the settings page.

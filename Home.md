@@ -1,4 +1,4 @@
-Leechio is a TorrentLeech addon for Stremio. Open a movie or an episode, pick a release, and it plays while it downloads. It runs on your own PC, and you need your own TorrentLeech account.
+Leechio is a TorrentLeech addon for Stremio. Open a movie, an episode or an anime from Kitsu, pick a release, and it plays while it downloads. It runs on your own PC, and you need your own TorrentLeech account.
 
 > **Experimental project, for educational purposes only. Use it at your own risk.**
 > Use it only if you have enough upload credit and bonus points, or a VIP account. Read [Seeding and ratio](Seeding-and-ratio) before you start.

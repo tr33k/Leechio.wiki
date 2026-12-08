@@ -17,6 +17,10 @@ These categories apply to movies only.
 
 TorrentLeech keeps non-English titles in their own section. There are separate switches for foreign movies and foreign TV series, both on by default.
 
+## Anime
+
+From version 0.1.4, anime opened from the Kitsu catalogue works too. There's nothing to switch on: TorrentLeech's **Anime** category is always searched.
+
 ## Results per title
 
 The most streams listed for one movie or episode. The default is 100.
